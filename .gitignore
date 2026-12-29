@@ -18,3 +18,5 @@ results/
 .env
 .env.local
 .vercel/
+.vercel
+.env*

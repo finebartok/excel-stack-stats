@@ -228,6 +228,9 @@ export default function HomePage() {
           <h1 className="text-3xl font-semibold tracking-tight text-white">
             Excel Stack Stats
           </h1>
+          <h1 className="mt-2 text-2xl font-semibold tracking-tight text-amber-300">
+            صباح المرار الطافح يا رنا
+          </h1>
           <p className="mt-1 text-sm text-slate-400">
             Direct-to-Blob upload + Rust-accelerated Polars streaming min/max across
             mutual numerical columns.
@@ -260,7 +263,7 @@ export default function HomePage() {
           Drag &amp; drop large Excel workbooks here, or click to browse
         </p>
         <p className="mt-1 text-xs text-slate-400">
-          Supports .xlsx, .xls, .xlsb, .ods — multipart Blob upload bypasses the 4.5
+          Supports .xlsx, .xls, .xlsb, .ods - multipart Blob upload bypasses the 4.5
           MB Vercel payload cap
         </p>
         <input
@@ -276,7 +279,7 @@ export default function HomePage() {
       {/* Options */}
       <section className="mb-6 grid gap-4 rounded-xl border border-slate-800 bg-slate-900/60 p-4 sm:grid-cols-3">
         <label className="flex flex-col gap-1 text-xs text-slate-300">
-          <span>Target Sheet Name (optional — blank = all sheets)</span>
+          <span>Target Sheet Name (optional - blank = all sheets)</span>
           <input
             type="text"
             value={sheetFilter}
@@ -475,10 +478,10 @@ export default function HomePage() {
                   <tr key={row.column} className="hover:bg-slate-800/40">
                     <td className="px-4 py-3 font-medium text-white">{row.column}</td>
                     <td className="px-4 py-3 text-right font-mono text-sky-300">
-                      {row.min !== null ? row.min.toLocaleString() : "—"}
+                      {row.min !== null ? row.min.toLocaleString() : "-"}
                     </td>
                     <td className="px-4 py-3 text-right font-mono text-emerald-300">
-                      {row.max !== null ? row.max.toLocaleString() : "—"}
+                      {row.max !== null ? row.max.toLocaleString() : "-"}
                     </td>
                     <td className="px-4 py-3 text-right font-mono text-slate-300">
                       {row.valid_count.toLocaleString()}
@@ -487,10 +490,10 @@ export default function HomePage() {
                       {row.null_or_invalid_count.toLocaleString()}
                     </td>
                     <td className="px-4 py-3 text-xs text-slate-400">
-                      {row.min_source ?? "—"}
+                      {row.min_source ?? "-"}
                     </td>
                     <td className="px-4 py-3 text-xs text-slate-400">
-                      {row.max_source ?? "—"}
+                      {row.max_source ?? "-"}
                     </td>
                   </tr>
                 ))}

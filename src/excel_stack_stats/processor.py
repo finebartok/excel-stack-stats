@@ -26,7 +26,7 @@ def _extract_numeric_series(
     """
     dtype = series.dtype
 
-    # Native numeric columns (Int, UInt, Float, Decimal) — excludes Bool & Dates
+    # Native numeric columns (Int, UInt, Float, Decimal) - excludes Bool & Dates
     if dtype.is_numeric():
         return series.cast(pl.Float64), True, False
 

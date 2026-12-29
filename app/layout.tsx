@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Excel Stack Stats — Multi-Workbook Min/Max Aggregator",
+  title: "Excel Stack Stats - Multi-Workbook Min/Max Aggregator",
   description:
     "Upload large Excel workbooks, detect mutual columns, stack numerical columns, and compute global min/max.",
 };
