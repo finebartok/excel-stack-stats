@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "excel-stack-stats"
+version = "0.1.0"
+description = "Memory-efficient numerical column stacking and min/max aggregation across large Excel workbooks."
+requires-python = ">=3.10"
+dependencies = [
+    "polars>=1.18.0",
+    "fastexcel>=0.12.0",
+    "pyarrow>=17.0.0",
+    "xlsxwriter>=3.2.0",
+]
+
+[project.scripts]
+excel-stack-stats = "excel_stack_stats.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
